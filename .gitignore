@@ -1,0 +1,9 @@
+node_modules/
+fanfic.db
+fanfic.db-shm
+fanfic.db-wal
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+*.log
+.env
